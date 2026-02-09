@@ -1,16 +1,40 @@
-## Hi there 👋
+# 👋 Hi, I'm Saroj Aryal
 
-<!--
-**Hagemaru-252/Hagemaru-252** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Web Developer | 🌐 Tech Enthusiast | 💡 Lifelong Learner  
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!  
+I’m **Saroj Aryal**, a passionate **Web Developer** who loves building modern, responsive, and user-friendly web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧑‍💻 About Me
+
+- 💻 I specialize in **Web Development**
+- 🌱 Currently learning and improving my skills every day
+- 🛠️ I enjoy turning ideas into real-world projects
+- 🤝 Open to collaboration and new opportunities
+
+---
+
+## 🛠️ Tech Stack
+
+- **Frontend:** HTML, CSS, JavaScript  
+- **Backend:** (Learning / Exploring)  
+- **Tools:** Git, GitHub, VS Code  
+- **Others:** Responsive Design, Clean UI
+
+---
+
+## 📊 GitHub Stats
+
+![Saroj's GitHub stats](https://github-readme-stats.vercel.app/api?username=Hagemaru-252&show_icons=true&theme=radical)
+
+---
+
+## 🌐 Connect With Me
+
+- GitHub: [Hagemaru-252](https://github.com/Hagemaru-252)
+
+---
+
+⭐ *Thanks for visiting my profile! Feel free to check out my repositories and drop a star if you like my work.*
